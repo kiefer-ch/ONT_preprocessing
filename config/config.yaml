@@ -3,11 +3,15 @@ MODELS_DIR: "/home/christoph/dorado_models/"
 GPU_ID: "0" # can be a single integer, a comma separated list of integers, or "all";
 
 
+# SLOW5
+BITS_DEGRADE: "3"
+
+
 # Software
 DORADO_PATH: "dorado_1.4.0"
 SLOW5_DORADO_PATH: "slow5-dorado_1.1.1"
-BLUECRAB_PATH: "blue-crab_0.4.0"
+BLUECRAB_PATH: "blue-crab_0.5.0"
 
 
 # Colfile
-COLFILE: "config/example_metadata.csv"
+COLFILE: "config/config.csv"

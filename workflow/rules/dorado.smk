@@ -1,4 +1,3 @@
-# there is no current version of dorado available via conda
 def get_model(wildcards):
     model = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "dorado_model"]
     model = model.to_list()

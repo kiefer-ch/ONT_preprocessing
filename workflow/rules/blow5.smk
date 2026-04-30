@@ -6,9 +6,9 @@ rule bluecrab_p2s:
     params:
         bluecrab_path = config["BLUECRAB_PATH"]
     threads: 12
-#    conda: "../envs/bluecrab.yaml"
     shell:
         "{params.bluecrab_path} p2s -p 4 -t 8 {input} -o {output}"
+
 
 
 rule slow5tools_degrade:
@@ -17,7 +17,7 @@ rule slow5tools_degrade:
     output:
         "resources/blow5/{run_id}_degraded.blow5"
     params:
-        bits = 3
+        bits = config["BITS_DEGRADE"]
     threads: 12
     conda: "../envs/slow5tools.yaml"
     shell:
