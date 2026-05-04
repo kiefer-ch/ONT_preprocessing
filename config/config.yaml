@@ -1,7 +1,7 @@
 # Dorado
 MODELS_DIR: "/home/christoph/dorado_models/"
 GPU_ID: "0" # can be a single integer, a comma separated list of integers, or "all";
-
+MIN_Q: "7"
 
 # SLOW5
 BITS_DEGRADE: "3"

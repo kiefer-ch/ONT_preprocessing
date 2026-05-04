@@ -1,3 +1,5 @@
 resources/
 .snakemake/
 .~lock.*
+log/
+etc/
