@@ -9,9 +9,10 @@ rule pod5_merge:
         get_pod5_dir
     output:
         "resources/pod5/{run_id}.pod5"
+    threads: 4
     conda: "../envs/pod5.yaml"
     shell:
-        "pod5 merge {input}/*.pod5 -o {output}"
+        "pod5 merge -t {threads} -o {output} {input}/*.pod5"
 
 
 rule md5sum_pod5:
