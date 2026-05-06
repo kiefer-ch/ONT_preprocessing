@@ -1,5 +1,6 @@
-resources/
+resources
 .snakemake/
 .~lock.*
 log/
 etc/
+.tmp_pod5*

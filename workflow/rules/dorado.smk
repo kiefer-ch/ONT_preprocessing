@@ -4,16 +4,9 @@ def get_model(wildcards):
     return model
 
 
-def get_dorado_input(wildcards):
-    exp_id = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "experiment_id"]
-    exp_id = exp_id.to_list()[0]
-    pod5_file = "resources/pod5/{}.pod5".format(exp_id)
-    return pod5_file
-
-
 rule dorado_basecaller:
     input:
-        get_dorado_input
+        "resources/pod5/{run_id}.pod5"
     output:
         "resources/dorado/{run_id}_unmapped.bam"
     log:
@@ -47,16 +40,9 @@ rule md5sum_dorado:
         "md5sum {input} > {output}"
 
 
-def get_sl5dorado_input(wildcards):
-    exp_id = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "experiment_id"]
-    exp_id = exp_id.to_list()[0]
-    pod5_file = "resources/blow5/{}_degraded.blow5".format(exp_id)
-    return pod5_file
-
-
 rule sl5dorado_basecaller:
     input:
-        get_sl5dorado_input
+        "resources/blow5/{run_id}_degraded.blow5"
     output:
         "resources/dorado/{run_id}_degraded_unmapped.bam"
     params:

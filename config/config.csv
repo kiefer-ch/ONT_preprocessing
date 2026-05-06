@@ -1,3 +1,11 @@
-experiment_id,dorado_model,run_id
-test,hac@v5.2.0,test_hac
-test,sup@v5.2.0,test_sup
+input_dir,dorado_model,run_id
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/MP_05Gy_1_nopurif/20250214_1327_X2_FBA44883_f75cfb7b/pod5,hac@v5.2.0,MP_05Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/MP_0Gy_1_nopurif/20250214_1327_X1_FBA45294_0549dbc5/pod5,hac@v5.2.0,MP_0Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/MP_4Gy_1_nopurif/20250214_1327_X3_FBA20296_2240501b/pod5,hac@v5.2.0,MP_4Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/PM_05Gy_nopurif/20250205_1847_X5_FBA33588_8b086bd6/pod5,hac@v5.2.0,PM_05Gy_nopurif_1
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/PM_4Gy_nopurif/20250210_0732_X2_FBA29238_66060138/pod5,hac@v5.2.0,PM_05Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/PM_0Gy_nopurif/20250210_0732_X1_FBA20337_fdde0a27/pod5,hac@v5.2.0,PM_0Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/MP_4Gy_nopurif/20250210_0732_X3_FBA32472_735f943b/pod5,hac@v5.2.0,PM_4Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/SF_05Gy_nopurif/20250205_1424_X2_FAZ95562_781f54ea/pod5,hac@v5.2.0,SF_05Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/SF_0Gy_nopurif/20250205_1424_X1_FAZ99812_cf6ff108/pod5,hac@v5.2.0,SF_0Gy_nopurif
+/media/christoph/Elements/GridION/Globin_rad_proof_no1_counterpart_Feb2025/SF_4Gy_nopurif/20250205_1424_X3_FAZ99825_b59ded63/pod5,hac@v5.2.0,SF_4Gy_nopurif
