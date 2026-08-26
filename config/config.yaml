@@ -8,10 +8,9 @@ BITS_DEGRADE: "3"
 
 
 # Software
-DORADO_PATH: "dorado_1.4.0"
 SLOW5_DORADO_PATH: "slow5-dorado_1.1.1"
 BLUECRAB_PATH: "blue-crab_0.5.0"
 
 
 # Colfile
-COLFILE: "config/config.csv"
+COLFILE: "config/config_ontTestData.csv"
