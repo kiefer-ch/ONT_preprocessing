@@ -12,8 +12,13 @@ def get_pod5_file(wildcards):
 
 def get_model(wildcards):
     model = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "dorado_model"]
-    model = model.to_list()
-    return model
+    model = model.to_list()[0]
+    version = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "dorado_model_version"]
+    version = version.to_list()[0]
+    modifications = COLDATA.loc[COLDATA["run_id"] == wildcards.run_id, "dorado_model_modifications"]
+    modifications = modifications.to_list()[0]
+    full_model = model + "@v" + version + "," + modifications
+    return full_model
 
 
 def get_dorado_version(wildcards):
