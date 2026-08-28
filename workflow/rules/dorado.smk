@@ -41,7 +41,7 @@ rule dorado_basecaller:
     input:
         get_pod5_file
     output:
-        "resources/ubam/{run_id}_unmappep.bam"
+        "resources/ubam/{run_id}_unmapped.bam"
     log:
         "log/dorado/{run_id}.log"
     params:
